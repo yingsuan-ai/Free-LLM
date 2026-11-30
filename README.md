@@ -73,6 +73,7 @@ Sign up and receive credits to use until depleted.
 | [Scaleway](https://console.scaleway.com/generative-api/models) | Standard | 1M free tokens (trial) | 1M tokens | One-time trial | Mistral, Llama, Qwen (EU-hosted) |
 | [Yi AI](https://www.01.ai/) | Standard | Initial trial credits | Credit-based | One-time trial | Yi-Large (200K context) |
 | [Requesty](https://requesty.ai/) | Standard | Free monthly credits | Free monthly credits | Free tier included | Multi-provider routing |
+| [Qora API](https://qoraapi.com/) | Not published | $5 credit (on request via support@qoraapi.com, not automatic) | Credit-based | One-time | GPT, Claude, Gemini, Grok, DeepSeek (350+ models via relay) |
 
 ### 🖥️ Local / Self-Hosted (Unlimited & Private)
 
